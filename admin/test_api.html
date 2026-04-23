@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Test API Phiên Bản SP</title>
+</head>
+<body>
+<h1>Test API get_phienban_by_ncc.php</h1>
+<button onclick="testAPI()">Test NCC001</button>
+<pre id="output"></pre>
+
+<script>
+function testAPI() {
+    fetch('get_phienban_by_ncc.php?mancc=NCC001')
+        .then(response => {
+            console.log('Response status:', response.status);
+            console.log('Response headers:', response.headers);
+            return response.text();
+        })
+        .then(text => {
+            console.log('Response text:', text);
+            document.getElementById('output').textContent = text;
+            try {
+                var data = JSON.parse(text);
+                console.log('Parsed JSON:', data);
+            } catch(e) {
+                console.error('JSON parse error:', e);
+            }
+        })
+        .catch(error => {
+            console.error('Fetch error:', error);
+            document.getElementById('output').textContent = 'Error: ' + error.message;
+        });
+}
+</script>
+</body>
+</html>
