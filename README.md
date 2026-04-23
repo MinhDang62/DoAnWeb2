@@ -15,8 +15,8 @@
    - Đặt tên thư mục dự án là `hippie`.
    - Đường dẫn cấu hình gốc thường là: `C:\xampp\htdocs\hippie`
 
-### Bước 2: Import Database CHUẨN (chỉ 1 click)
-Toàn bộ dữ liệu khổng lồ (với thiết lập font chữ chuẩn, doanh thu mẫu và toàn bộ ảnh tải mượt) đã được gộp lại thành 1 file duy nhất.
+### Bước 2: Import Database 
+Toàn bộ dữ liệu đã được gộp lại thành 1 file duy nhất.
 
 1. Truy cập vào **[http://localhost/phpmyadmin/](http://localhost/phpmyadmin/)**
 2. Không cần tạo database trước (File sẽ tự tạo db tên `hippie`).
